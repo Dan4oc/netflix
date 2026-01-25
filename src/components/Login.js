@@ -102,12 +102,9 @@ const Login = () => {
     setIsEmailUsed(false);
   }, [location]);
 
-    
-
   useEffect(() => {
 const onLangChanged = () => setLang(localStorage.getItem("lang") || "en");
 window.addEventListener("lang-changed", onLangChanged);
-
 
 return () => {
 window.removeEventListener("lang-changed", onLangChanged);
