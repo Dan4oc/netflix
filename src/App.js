@@ -35,11 +35,11 @@ return () => window.removeEventListener("lang-changed", onLangChanged);
                <Header lang={lang} />
                <Banner lang={lang} />
                <List lang={lang} titleKey="originals" param="originals" />
-<List lang={lang} titleKey="trending" param="trending" />
-<List lang={lang} titleKey="now_playing" param="now_playing" />
-<List lang={lang} titleKey="popular" param="popular" />
-<List lang={lang} titleKey="top_rated" param="top_rated" />
-<List lang={lang} titleKey="upcoming" param="upcoming" />
+              <List lang={lang} titleKey="trending" param="trending" />
+              <List lang={lang} titleKey="now_playing" param="now_playing" />
+              <List lang={lang} titleKey="popular" param="popular" />
+              <List lang={lang} titleKey="top_rated" param="top_rated" />
+              <List lang={lang} titleKey="upcoming" param="upcoming" />
              </>}
               />
           <Route path="/login" element={
